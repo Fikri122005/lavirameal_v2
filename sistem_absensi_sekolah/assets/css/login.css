@@ -1,0 +1,41 @@
+/* Login page styles + simple animated particles background */
+:root{
+  --bg-color:#0b63c4; /* blue background as requested */
+  --card-bg:#fff;
+  --accent:#0b63c4; /* green accent for button like original */
+  --muted:#8f8888;
+}
+html,body{height:100%;}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial; background:var(--bg-color); color:#111;}
+
+/* full-screen canvas for particle network */
+#particles-canvas{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0;pointer-events:none}
+
+/* central layout */
+.login-wrap{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:32px;z-index:1}
+.login-card{width:420px;background:var(--card-bg);border-radius:16px;padding:34px 36px;box-shadow:0 12px 40px rgba(3,10,25,0.25);position:relative}
+.logo{display:flex;flex-direction:column;align-items:center;gap:8px;margin-bottom:10px}
+.logo img{height:64px}
+.app-name{font-weight:700;color:var(--bg-color)}
+.sub{color:var(--muted);font-size:14px;margin-top:2px}
+
+/* form */
+.form-group{display:flex;flex-direction:column;margin-bottom:14px}
+.form-group label{font-size:13px;color:var(--muted);margin-bottom:8px}
+.input-eq{padding:12px 14px;border-radius:8px;border:1px solid #e6e9ef;font-size:15px}
+.input-eq:focus{outline:none;border-color:rgba(11,99,196,0.6);box-shadow:0 0 0 4px rgba(11,99,196,0.08)}
+
+.btn{display:inline-block;padding:12px 18px; background: linear-gradient(135deg, #0b63c4, #0b63c4); color:#fff; border-radius:8px; border:0; font-weight:600; cursor:pointer}
+.btn:active{transform:translateY(1px)}
+.btn-google{display:flex;align-items:center;gap:12px;padding:10px;border-radius:8px;background:#fff;border:1px solid rgba(0,0,0,0.08);box-shadow:0 6px 18px rgba(3,10,25,0.05);color:#111}
+.btn-google .gicon{width:20px;height:20px;display:inline-block}
+.or{text-align:center;color:var(--muted);font-size:13px;margin:12px 0}
+.footer-note {
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+  margin-top:12px
+}
+
+/* small screens */
+@media (max-width:480px){.login-card{width:100%;padding:22px;border-radius:12px}}

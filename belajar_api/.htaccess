@@ -1,0 +1,8 @@
+RewriteEngine On 
+# Jika request bukan untuk file yang ada (gambar, css, dll) 
+RewriteCond %{REQUEST_FILENAME} !-f 
+RewriteCond %{REQUEST_FILENAME} !-d 
+# Alihkan semua request ke api.php 
+RewriteRule ^(.*)$ api.php [QSA,L]
+
+
